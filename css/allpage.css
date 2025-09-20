@@ -1,0 +1,96 @@
+* { margin: 0; padding: 0;    box-sizing: border-box;}
+
+  /* Header Navbar Codes ----------------------------*/
+
+.wrap { width: 100%; height: 100vh; background-color: white; }
+
+.navbar { width: 85%; margin: auto; display: flex; align-items: center;  justify-content: space-between;  padding: 10px; }
+
+.logo { width: 120px; cursor: pointer; }
+   
+.navbar ul {display: flex; gap: 20px; }
+    
+.navbar ul li { list-style: none;}
+  
+.navbar ul li a { color: black; text-decoration: none;}
+
+.navbar li:hover a {color: blue;   } 
+
+
+/* Login Codes Here ------------------------------*/
+  
+.cont {width: 500px; margin: 0 auto; margin-top: 225px; }  
+    
+.fr { color: silver; }
+ 
+.cont h1 { margin-bottom: 35px; text-align: center; font-family: sans-serif; }
+        
+.h span { color: #28C294;  }
+    
+.cont form {  width: 100%; background-color: white; padding: 20px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+   
+.control { width: 100%; padding: 10px; margin-top: 10px; border: 1px solid gray; border-radius: 4px;}
+     
+.box { margin-top: 10px; margin-bottom: 40px; color: silver; }
+    
+.btn { width: 100%; padding: 10px 0; color: white; background-color: #28C294; border: none; border-radius: 5px; font-size: larger; cursor: pointer; }
+    
+
+/* Home Section ----------------------------*/
+
+.home { display: flex; justify-content: center; margin-top: 130px;}
+    
+.h { text-align: center;}
+   
+.comment p { line-height: 45px; font-size: 20px; text-align: center;}
+     
+.comment {background-color: #D1E9F6; padding: 30px 90px; border-radius: 10px; margin: 0 auto;}
+  
+.fm { cursor: pointer;}
+
+.fontlog { margin-left: 350px;}
+
+.signin { background-color: #28C294; text-decoration: none; padding: 10px 30px; border-radius: 4px; color: white; margin-left: 120px;  }
+
+
+
+@media (max-width: 768px) {
+    .navbar {
+      gap: 10px;
+    }
+  
+    .cont {
+      width: 90%;
+      margin-top: 100px;
+    }
+  
+    .home {
+      margin-top: 50px;
+      flex-direction: column;
+    }
+  
+    .comment {
+      padding: 30px 30px;
+    }
+
+    .fontlog {
+        margin: auto;
+    }
+  }
+  
+@media (max-width: 480px) {
+    .cont {
+      width: 100%;
+      margin-top: 50px;
+    }
+  
+    .navbar ul li {
+      margin: 0 10px;
+    }
+  
+    .signin {
+      margin-left: 0;
+    }
+
+  }
+  

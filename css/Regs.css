@@ -1,0 +1,41 @@
+* { box-sizing: border-box;}
+
+.Reg { display: flex; margin-left: 280px; margin-top: 80px;}
+
+.rf {width: 800px; height: 72.4vh;}
+
+.fr { width: 500px;  height: 40%; }
+
+.fr form { background-color: white; border-radius: 4px; width: 100%; height: 100%; padding: 20px;}
+
+.fr form h1 {text-align: center;  padding: 20px; color: black;}
+
+.fr form span { color: #28C294;}
+
+.fr form .cm { width: 100%; height: 30px; margin: 10px 0 18px 0;}
+
+.fr select { padding: 0 10px; height: 30px; margin: 10px 0 18ox 0;}
+
+
+@media (max-width: 768px) {
+    .navbar {
+      gap: 10px;
+    }
+  
+    .cont {
+      width: 90%;
+      margin-top: 100px;
+    }
+
+    .rf {
+        display: none;
+    }
+
+    .Reg { 
+        display: unset; 
+        }
+    
+  }
+  
+
+  
